@@ -1,0 +1,85 @@
+<svg width="900" height="430" viewBox="0 0 900 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Formacao: ADS (UNISUAM), pos em Engenharia de Software com enfase em Qualidade e Teste (UNOPAR), cursos e idiomas">
+<defs>
+<linearGradient id="c0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+<linearGradient id="c1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+<linearGradient id="c2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#4338ca"/></linearGradient>
+<linearGradient id="c3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#be185d"/></linearGradient>
+<clipPath id="outer"><rect width="900" height="430" rx="28"/></clipPath>
+<clipPath id="kA"><rect x="20" y="46" width="420" height="118" rx="18"/></clipPath>
+<clipPath id="kB"><rect x="460" y="46" width="420" height="118" rx="18"/></clipPath>
+<clipPath id="kC"><rect x="20" y="208" width="420" height="104" rx="18"/></clipPath>
+<clipPath id="kD"><rect x="460" y="208" width="420" height="104" rx="18"/></clipPath>
+<clipPath id="kE"><rect x="20" y="358" width="860" height="52" rx="18"/></clipPath>
+</defs>
+<style>
+text{font-family:'SF Pro Display','Segoe UI','Helvetica Neue',Arial,sans-serif}
+.mono{font-family:'SF Mono','JetBrains Mono',Consolas,'Courier New',monospace}
+.hl{opacity:0;fill:#8b5cf6;animation:hl 12s infinite}
+@keyframes hl{0%{opacity:0}2%{opacity:.22}12%{opacity:.22}14%{opacity:0}100%{opacity:0}}
+</style>
+<g clip-path="url(#outer)"><rect width="900" height="430" fill="#0e0b1f"/></g>
+<rect x=".75" y=".75" width="898.5" height="428.5" rx="27.5" fill="none" stroke="#2a2250" stroke-width="1.5"/>
+<text class="mono" x="26" y="34" font-size="12" letter-spacing="1" fill="#8b87aa">formacao.exe</text>
+<text class="mono" x="26" y="196" font-size="12" letter-spacing="1" fill="#8b87aa">cursos.exe</text>
+<text class="mono" x="26" y="346" font-size="12" letter-spacing="1" fill="#8b87aa">idiomas.exe</text>
+<rect x="20" y="46" width="420" height="118" rx="18" fill="#15112b" stroke="#2a2250"/>
+<g clip-path="url(#kA)"><rect class="hl" x="20" y="46" width="420" height="118" style="animation-delay:0s"/></g>
+<rect x="36" y="64" width="44" height="44" rx="12" fill="url(#c0)"/>
+<text x="58" y="92" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">G</text>
+<text class="mono" x="96" y="76" font-size="11" letter-spacing="1.2" fill="#a78bfa">GRADUAÇÃO</text>
+<rect x="360" y="60" width="64" height="24" rx="12" fill="#8b5cf6" fill-opacity=".18" stroke="#8b5cf6" stroke-opacity=".45"/>
+<text class="mono" x="392" y="76" font-size="12" fill="#c4b5fd" text-anchor="middle">2025</text>
+<text x="96" y="102" font-size="15" font-weight="600" fill="#f1efff">Análise e Desenvolvimento de Sistemas</text>
+<text x="96" y="124" font-size="13" fill="#8b87aa">UNISUAM</text>
+<rect x="460" y="46" width="420" height="118" rx="18" fill="#15112b" stroke="#2a2250"/>
+<g clip-path="url(#kB)"><rect class="hl" x="460" y="46" width="420" height="118" style="animation-delay:1.5s"/></g>
+<rect x="476" y="64" width="44" height="44" rx="12" fill="url(#c2)"/>
+<text x="498" y="92" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">P</text>
+<text class="mono" x="536" y="76" font-size="11" letter-spacing="1.2" fill="#a78bfa">PÓS-GRADUAÇÃO</text>
+<rect x="800" y="60" width="64" height="24" rx="12" fill="#8b5cf6" fill-opacity=".18" stroke="#8b5cf6" stroke-opacity=".45"/>
+<text class="mono" x="832" y="76" font-size="12" fill="#c4b5fd" text-anchor="middle">2026</text>
+<text x="536" y="102" font-size="15" font-weight="600" fill="#f1efff">Engenharia de Software com ênfase</text>
+<text x="536" y="122" font-size="15" font-weight="600" fill="#f1efff">em Qualidade e Teste</text>
+<text x="536" y="144" font-size="13" fill="#8b87aa">UNOPAR</text>
+<rect x="20" y="208" width="420" height="104" rx="18" fill="#15112b" stroke="#2a2250"/>
+<g clip-path="url(#kC)">
+<rect class="hl" x="20" y="208" width="420" height="52" style="animation-delay:3s"/>
+<rect x="34" y="218" width="32" height="32" rx="9" fill="url(#c2)"/>
+<text x="50" y="239" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Fg</text>
+<text x="78" y="239" font-size="16" font-weight="500" fill="#f1efff">Figma</text>
+<text x="398" y="239" font-size="12.5" fill="#8b87aa" text-anchor="end">Cursae · 2025</text>
+<path d="M414 228l6 6-6 6" fill="none" stroke="#5b5680" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="78" y1="260" x2="440" y2="260" stroke="#2a2250"/>
+<rect class="hl" x="20" y="260" width="420" height="52" style="animation-delay:4.5s"/>
+<rect x="34" y="270" width="32" height="32" rx="9" fill="url(#c1)"/>
+<text x="50" y="291" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">DB</text>
+<text x="78" y="291" font-size="16" font-weight="500" fill="#f1efff">MySQL</text>
+<text x="398" y="291" font-size="12.5" fill="#8b87aa" text-anchor="end">Curso em Vídeo · 2023</text>
+<path d="M414 280l6 6-6 6" fill="none" stroke="#5b5680" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="460" y="208" width="420" height="104" rx="18" fill="#15112b" stroke="#2a2250"/>
+<g clip-path="url(#kD)">
+<rect class="hl" x="460" y="208" width="420" height="52" style="animation-delay:6s"/>
+<rect x="474" y="218" width="32" height="32" rx="9" fill="url(#c0)"/>
+<text x="490" y="239" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">JS</text>
+<text x="518" y="239" font-size="16" font-weight="500" fill="#f1efff">NLW Pocket: JavaScript</text>
+<text x="838" y="239" font-size="12.5" fill="#8b87aa" text-anchor="end">Rocketseat · 2024</text>
+<path d="M854 228l6 6-6 6" fill="none" stroke="#5b5680" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="518" y1="260" x2="880" y2="260" stroke="#2a2250"/>
+<rect class="hl" x="460" y="260" width="420" height="52" style="animation-delay:7.5s"/>
+<rect x="474" y="270" width="32" height="32" rx="9" fill="url(#c3)"/>
+<text x="490" y="291" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Dv</text>
+<text x="518" y="291" font-size="16" font-weight="500" fill="#f1efff">Discover</text>
+<text x="838" y="291" font-size="12.5" fill="#8b87aa" text-anchor="end">Rocketseat · 2023</text>
+<path d="M854 280l6 6-6 6" fill="none" stroke="#5b5680" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="20" y="358" width="860" height="52" rx="18" fill="#15112b" stroke="#2a2250"/>
+<g clip-path="url(#kE)">
+<rect class="hl" x="20" y="358" width="860" height="52" style="animation-delay:9s"/>
+<rect x="34" y="368" width="32" height="32" rx="9" fill="url(#c2)"/>
+<text x="50" y="389" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">En</text>
+<text x="78" y="389" font-size="16" font-weight="500" fill="#f1efff">Inglês</text>
+<text x="838" y="389" font-size="12.5" fill="#8b87aa" text-anchor="end">intermediário</text>
+<path d="M854 378l6 6-6 6" fill="none" stroke="#5b5680" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
