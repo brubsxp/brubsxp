@@ -13,7 +13,6 @@ curto jogos, interfaces bonitas e código que funciona de primeira (ou quase).
 <div align="center">
 <img src="assets/formacao.svg" alt="formacao: ADS (UNISUAM), pos em Engenharia de Software com enfase em Qualidade e Teste (UNOPAR), cursos e idiomas" width="100%">
 <img src="assets/skills.svg" alt="inventario, habilidades e missao atual: Java" width="100%">
-<img src="https://skillicons.dev/icons?i=js,nodejs,html,css,mysql,git,github,figma,java&theme=dark" alt="stack">
 </div>
 
 <br>
